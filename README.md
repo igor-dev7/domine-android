@@ -1,13 +1,13 @@
 # Domine — app Android
 
-Versão Android do Domine (gestão de TI): chamados, inventário de equipamentos, base de
+Versão Android do [Domine](https://github.com/igor-dev7/domine) (gestão de TI): chamados, inventário de equipamentos, base de
 conhecimento, relatórios, auditoria e LGPD. Segue a identidade do sistema web (tema escuro
 `#101010`, azul `#2563EB`, fonte Inter, logos de `frontend/public/logos`, ícones Hugeicons) e as
 regras de negócio do charter (RN-001 a RN-020).
 
 ## Como abrir
 
-1. Android Studio → **Open** → selecione a pasta `android/`.
+1. Clone este repositório e, no Android Studio → **Open**, selecione a pasta clonada.
 2. Aguarde o Gradle sincronizar (AGP 8.12.3, Kotlin 2.0.21, JDK 17 ou 21).
 3. Rode o módulo `app` num emulador ou aparelho com Android 8.0 (API 26) ou superior.
 

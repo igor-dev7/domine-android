@@ -27,7 +27,7 @@ def tocar_interruptor(texto):
     if ATIVA:
         ATIVA.toques.append(time.time() - ATIVA.inicio)
 
-SAIDA = Path(__file__).parent.parent / "gravacoes"  # android/video/gravacoes (fora do git)
+SAIDA = Path(__file__).parent.parent / "gravacoes"  # video/gravacoes (fora do git)
 LATENCIA = 0.05  # medido: o primeiro quadro sai ~0,05 s depois de disparar o screenrecord
 SAIDA.mkdir(exist_ok=True)
 
